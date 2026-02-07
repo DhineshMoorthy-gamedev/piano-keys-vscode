@@ -1,0 +1,81 @@
+{
+  "name": "piano-keys",
+  "displayName": "Piano Keys",
+  "description": "Turn your coding into a musical experience! Hear beautiful grand piano sounds as you type.",
+  "version": "1.0.0",
+  "publisher": "DhineshMoorthy",
+  "author": {
+    "name": "Dhinesh Moorthy"
+  },
+  "license": "MIT",
+  "icon": "images/icon.jpg",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DhineshMoorthy/piano-keys-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/DhineshMoorthy/piano-keys-vscode/issues"
+  },
+  "homepage": "https://github.com/DhineshMoorthy/piano-keys-vscode#readme",
+  "categories": [
+    "Other",
+    "Keymaps"
+  ],
+  "keywords": [
+    "piano",
+    "music",
+    "sound",
+    "audio",
+    "typing",
+    "keyboard",
+    "fun",
+    "productivity",
+    "grand piano",
+    "sound effects"
+  ],
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "badges": [
+    {
+      "url": "https://img.shields.io/visual-studio-marketplace/v/DhineshMoorthy.piano-keys",
+      "href": "https://marketplace.visualstudio.com/items?itemName=DhineshMoorthy.piano-keys",
+      "description": "VS Marketplace Version"
+    },
+    {
+      "url": "https://img.shields.io/visual-studio-marketplace/i/DhineshMoorthy.piano-keys",
+      "href": "https://marketplace.visualstudio.com/items?itemName=DhineshMoorthy.piano-keys",
+      "description": "VS Marketplace Installs"
+    }
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "piano-keys.enable",
+        "title": "Piano Keys: Enable"
+      },
+      {
+        "command": "piano-keys.disable",
+        "title": "Piano Keys: Disable"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^5.0.0"
+  }
+}

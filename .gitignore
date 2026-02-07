@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+
+# Package files
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode-test/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
