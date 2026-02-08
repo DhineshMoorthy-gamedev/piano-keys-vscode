@@ -2,13 +2,13 @@
   "name": "piano-keys",
   "displayName": "Piano Keys",
   "description": "Turn your coding into a musical experience! Hear beautiful grand piano sounds as you type.",
-  "version": "1.0.0",
+  "version": "1.2.2",
   "publisher": "DhineshMoorthy",
   "author": {
     "name": "Dhinesh Moorthy"
   },
   "license": "MIT",
-  "icon": "images/icon.jpg",
+  "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -66,7 +66,17 @@
         "command": "piano-keys.disable",
         "title": "Piano Keys: Disable"
       }
-    ]
+    ],
+    "configuration": {
+      "title": "Piano Keys",
+      "properties": {
+        "piano-keys.autoActivate": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically enable Piano Keys when VS Code starts."
+        }
+      }
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",

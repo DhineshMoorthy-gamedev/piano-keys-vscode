@@ -1,6 +1,29 @@
+# Source files
 .vscode/**
 .vscode-test/**
 src/**
+
+# Config files
 .gitignore
 tsconfig.json
+.eslintrc*
+.prettierrc*
+
+# Build artifacts
 **/*.map
+**/*.ts
+!**/*.d.ts
+
+# Dependencies (not needed - vsce bundles automatically)
+node_modules/**
+
+# Development files
+*.vsix
+.git/**
+.github/**
+
+# Misc
+**/*.md
+!README.md
+!CHANGELOG.md
+images/profile.jpg
